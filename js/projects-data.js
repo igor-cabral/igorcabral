@@ -4,45 +4,120 @@
    ============================================================ */
 const PROJECTS = [
   {
-    "slug": "paroquia-nossa-senhora-de-fatima",
-    "name": "Paróquia Nossa Senhora de Fátima",
-    "category": "Identidade Visual e Comunicação Instituc",
-    "segment": "",
+    "slug": "menuazul",
+    "name": "Menu Azul",
+    "category": "Sistema web",
+    "segment": "Restaurantes e delivery",
     "year": "2026",
     "status": "Projeto real",
     "featured": true,
-    "description": "Desenvolvimento de um manual de identidade visual e comunicação institucional, reunindo diretrizes da marca, padronização gráfica e orientações para a comunicação da PASCOM.",
-    "cover": "/public/images/projects/paroquia-nossa-senhora-de-fatima/image.webp",
+    "description": "Cardápio digital, delivery, cozinha e caixa em um só lugar. Um sistema completo para restaurantes, criado do zero.",
+    "cover": "/public/images/projects/menuazul/capa.svg",
     "images": [
       {
-        "src": "/public/images/projects/paroquia-nossa-senhora-de-fatima/image.webp",
-        "alt": ""
-      },
-      {
-        "src": "/public/images/projects/paroquia-nossa-senhora-de-fatima/image-2.webp",
-        "alt": ""
-      },
-      {
-        "src": "/public/images/projects/paroquia-nossa-senhora-de-fatima/image-3.webp",
-        "alt": ""
-      },
-      {
-        "src": "/public/images/projects/paroquia-nossa-senhora-de-fatima/image-4.webp",
-        "alt": ""
+        "src": "/public/images/projects/menuazul/capa.svg",
+        "alt": "Menu Azul — cardápio, cozinha e caixa"
       }
     ],
-    "context": "A Paróquia Nossa Senhora de Fátima precisava reunir e organizar suas diretrizes visuais e de comunicação em um único material, facilitando a padronização dos conteúdos produzidos pela PASCOM.",
-    "challenge": "Organizar as orientações de identidade visual e comunicação em um material claro, funcional e acessível, que pudesse orientar diferentes pessoas envolvidas na produção de conteúdos paroquiais.",
-    "solution": "Foi desenvolvido um manual institucional que reúne regras de aplicação da marca, cores, tipografia, estilo fotográfico, padrões gráficos e orientações para a comunicação digital e pastoral.",
+    "context": "Restaurantes e lanchonetes costumam usar uma ferramenta para o cardápio, outra para o delivery, e a cozinha e o caixa ficam no papel ou no WhatsApp. O Menu Azul reúne tudo isso em uma única plataforma, que atende vários restaurantes ao mesmo tempo.",
+    "challenge": "Fazer o pedido sair do celular do cliente e chegar certo na cozinha, no bar e no caixa, em telas simples o bastante para serem usadas no meio da correria do atendimento, com acessos separados para dono, caixa, cozinha e garçom.",
+    "solution": "Uma aplicação web em que cada mesa tem seu QR Code, o delivery e a retirada entram como pedidos no mesmo fluxo, a cozinha acompanha por setor e o caixa fecha a conta e imprime. Há ainda pratos em 3D e AR, sugestões de acompanhamentos e um assistente de IA que ajuda o dono a entender as vendas e criar combos e promoções.",
     "delivery": [
-      "Manual de Marca",
-      "Design Editorial",
-      "Estratégia de Conteúdo"
+      "Sistema web completo",
+      "Banco de dados e regras de acesso",
+      "Interface para cliente, cozinha, caixa e garçom",
+      "Painel de administração"
     ],
     "technologies": [
-      "Adobe Illustrator",
-      "Adobe Photoshop",
-      "PowerPoint"
+      "JavaScript",
+      "Supabase",
+      "Cloudflare Workers",
+      "IA (Gemini)"
+    ],
+    "externalUrl": "https://menuazul.igorcabral.dev.br/"
+  },
+  {
+    "slug": "loucas-por-canetas",
+    "name": "Loucas por Canetas",
+    "category": "Sistema web",
+    "segment": "Etiquetas escolares",
+    "year": "2026",
+    "status": "Projeto real",
+    "featured": true,
+    "description": "Sistema de pedidos de etiquetas escolares personalizadas, com prévia do nome ao vivo, pagamento por Pix e cartão e painel de produção.",
+    "cover": "/public/images/projects/loucas-por-canetas/capa.webp",
+    "images": [
+      {
+        "src": "/public/images/projects/loucas-por-canetas/capa.webp",
+        "alt": "Loucas por Canetas — página inicial com prévia do nome nas etiquetas"
+      },
+      {
+        "src": "/public/images/projects/loucas-por-canetas/celular.webp",
+        "alt": "Loucas por Canetas — versão para celular"
+      },
+      {
+        "src": "/public/images/projects/loucas-por-canetas/como-funciona.webp",
+        "alt": "Loucas por Canetas — seção Como funciona"
+      }
+    ],
+    "context": "A Loucas por Canetas vende etiquetas escolares personalizadas. Na volta às aulas os pedidos chegam todos de uma vez, cada um com nomes, temas e quantidades diferentes.",
+    "challenge": "Fazer o cliente enxergar o resultado antes de comprar, receber o nome de cada criança sem erro de digitação e dar à loja uma forma simples de cobrar, acompanhar e produzir muitos pedidos em poucas semanas.",
+    "solution": "Um site em que o cliente digita o nome e vê as etiquetas na hora, escolhe o tema, paga com Pix ou cartão e confere tudo antes de confirmar. Do lado da loja, um painel com pedidos, produtos, lista de produção e ajustes, para cada pedido ser acompanhado até a entrega.",
+    "delivery": [
+      "Landing page",
+      "Fluxo de pedido",
+      "Pagamento online",
+      "Painel administrativo"
+    ],
+    "technologies": [
+      "JavaScript",
+      "Supabase",
+      "Mercado Pago",
+      "Cloudflare Workers"
+    ],
+    "externalUrl": "https://loucaporcanetas.igorcabral.dev.br/"
+  },
+  {
+    "slug": "niver-manu",
+    "name": "Convite Niver da Manu",
+    "category": "Convite digital",
+    "segment": "Aniversário",
+    "year": "2026",
+    "status": "Projeto real",
+    "featured": true,
+    "description": "Convite digital de aniversário com envelope animado, colagem de adesivos para arrastar, contagem regressiva, mapa e botão para salvar na agenda.",
+    "cover": "/public/images/projects/niver-manu/capa.webp",
+    "images": [
+      {
+        "src": "/public/images/projects/niver-manu/capa.webp",
+        "alt": "Convite da Manu — envelope, cartão e contagem regressiva"
+      },
+      {
+        "src": "/public/images/projects/niver-manu/envelope.webp",
+        "alt": "Convite da Manu — envelope fechado"
+      },
+      {
+        "src": "/public/images/projects/niver-manu/convite.webp",
+        "alt": "Convite da Manu — cartão aberto"
+      },
+      {
+        "src": "/public/images/projects/niver-manu/contagem.webp",
+        "alt": "Convite da Manu — contagem regressiva, confete, mapa e agenda"
+      }
+    ],
+    "context": "Um aniversário de 19 anos, com a festa em uma pizzaria de Joinville. A ideia era um convite que desse vontade de abrir e que já resolvesse o que o convidado precisa saber: quando, onde e como chegar.",
+    "challenge": "Criar algo com cara de festa e cheio de detalhes, que funcionasse bem em qualquer celular, abrisse rápido pelo link do WhatsApp e não exigisse instalar nada.",
+    "solution": "Uma única página com envelope animado, cartão em estilo colagem com adesivos que se arrastam, contagem regressiva ao vivo, confete, link para o mapa e botão para salvar o evento na agenda.",
+    "delivery": [
+      "Design do convite",
+      "Desenvolvimento",
+      "Animações e interações",
+      "Publicação do link"
+    ],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
     ],
     "externalUrl": ""
   },
@@ -83,6 +158,49 @@ const PROJECTS = [
       "JavaScript"
     ],
     "externalUrl": "https://betelincorporadora.com.br"
+  },
+  {
+    "slug": "paroquia-nossa-senhora-de-fatima",
+    "name": "Paróquia Nossa Senhora de Fátima",
+    "category": "Identidade visual",
+    "segment": "",
+    "year": "2026",
+    "status": "Projeto real",
+    "featured": true,
+    "description": "Desenvolvimento de um manual de identidade visual e comunicação institucional, reunindo diretrizes da marca, padronização gráfica e orientações para a comunicação da PASCOM.",
+    "cover": "/public/images/projects/paroquia-nossa-senhora-de-fatima/image.webp",
+    "images": [
+      {
+        "src": "/public/images/projects/paroquia-nossa-senhora-de-fatima/image.webp",
+        "alt": ""
+      },
+      {
+        "src": "/public/images/projects/paroquia-nossa-senhora-de-fatima/image-2.webp",
+        "alt": ""
+      },
+      {
+        "src": "/public/images/projects/paroquia-nossa-senhora-de-fatima/image-3.webp",
+        "alt": ""
+      },
+      {
+        "src": "/public/images/projects/paroquia-nossa-senhora-de-fatima/image-4.webp",
+        "alt": ""
+      }
+    ],
+    "context": "A Paróquia Nossa Senhora de Fátima precisava reunir e organizar suas diretrizes visuais e de comunicação em um único material, facilitando a padronização dos conteúdos produzidos pela PASCOM.",
+    "challenge": "Organizar as orientações de identidade visual e comunicação em um material claro, funcional e acessível, que pudesse orientar diferentes pessoas envolvidas na produção de conteúdos paroquiais.",
+    "solution": "Foi desenvolvido um manual institucional que reúne regras de aplicação da marca, cores, tipografia, estilo fotográfico, padrões gráficos e orientações para a comunicação digital e pastoral.",
+    "delivery": [
+      "Manual de Marca",
+      "Design Editorial",
+      "Estratégia de Conteúdo"
+    ],
+    "technologies": [
+      "Adobe Illustrator",
+      "Adobe Photoshop",
+      "PowerPoint"
+    ],
+    "externalUrl": ""
   },
   {
     "slug": "corte-barbearia",
@@ -162,5 +280,5 @@ function getProjectBySlug(slug){
 }
 
 function projectUrl(project){
-  return `/projetos/projeto.html?slug=${encodeURIComponent(project.slug)}`;
+  return `/projetos/${encodeURIComponent(project.slug)}/`;
 }

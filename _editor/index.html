@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <title>Painel — igor cabral.</title>
+  <link rel="icon" href="../public/images/system/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800;900&display=swap">
+  <link rel="stylesheet" href="editor.css">
+</head>
+<body>
+
+  <!-- Aviso quando o editor não foi aberto pelo atalho -->
+  <div class="offline" id="offline" hidden>
+    <div class="offline-card">
+      <span class="kicker">QUASE LÁ</span>
+      <h1>Abra o editor pelo atalho</h1>
+      <p>Para salvar suas alterações sozinho, o painel precisa ser aberto pelo arquivo da pasta do site:</p>
+      <ul>
+        <li><b>Windows:</b> dois cliques em <code>ABRIR-EDITOR.bat</code></li>
+        <li><b>Mac / Linux:</b> dois cliques em <code>ABRIR-EDITOR.command</code></li>
+      </ul>
+      <p class="muted">Ele abre esta mesma tela, já pronta para usar.</p>
+    </div>
+  </div>
+
+  <header class="top">
+    <div class="brand"><strong>igor cabral<i>.</i></strong><span>painel do site</span></div>
+    <nav class="tabs" aria-label="Seções">
+      <button class="tab is-active" data-view="projects">Projetos</button>
+      <button class="tab" data-view="site">Dados do site</button>
+    </nav>
+    <div class="top-right">
+      <span class="save-state" id="save-state" data-s="ok" role="status" aria-live="polite"><i></i><span>Tudo salvo</span></span>
+      <a class="btn ghost" href="/" target="_blank" rel="noopener">Ver site ↗</a>
+      <button class="btn" id="btn-publish">Publicar</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- PROJETOS -->
+    <section class="view is-active" id="view-projects">
+      <div class="intro">
+        <span class="kicker">PORTFÓLIO</span>
+        <h1>Seus projetos</h1>
+        <p>Clique em um projeto para editar. Arraste para mudar a ordem. Tudo é salvo automaticamente.</p>
+      </div>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <!-- DADOS DO SITE -->
+    <section class="view" id="view-site">
+      <div class="intro">
+        <span class="kicker">CONTATO E PREÇOS</span>
+        <h1>Dados do site</h1>
+        <p>Mudou o número, o e-mail ou os preços? Altere aqui e o site inteiro é atualizado.</p>
+      </div>
+
+      <div class="card">
+        <h2>Contato</h2>
+        <div class="fields">
+          <label class="field">
+            <span>WhatsApp</span>
+            <input id="cfg-wa" inputmode="tel" placeholder="(47) 99999-9999" autocomplete="off">
+            <small id="wa-hint"></small>
+          </label>
+          <label class="field">
+            <span>E-mail</span>
+            <input id="cfg-email" type="email" placeholder="voce@email.com" autocomplete="off">
+          </label>
+          <label class="field">
+            <span>Instagram</span>
+            <input id="cfg-ig" placeholder="@seuusuario" autocomplete="off">
+            <small>Pode colar o @ ou o link do perfil.</small>
+          </label>
+        </div>
+        <label class="field">
+          <span>Mensagem que aparece pronta no WhatsApp do cliente</span>
+          <textarea id="cfg-wa-msg" rows="3"></textarea>
+        </label>
+      </div>
+
+      <div class="card">
+        <h2>Preços exibidos no site</h2>
+        <div class="fields three">
+          <label class="field"><span>Site a partir de (R$)</span><input id="cfg-pmin" type="number" min="0" inputmode="numeric"></label>
+          <label class="field"><span>Site até (R$)</span><input id="cfg-pmax" type="number" min="0" inputmode="numeric"></label>
+          <label class="field"><span>Domínio por ano (R$)</span><input id="cfg-pdom" type="number" min="0" inputmode="numeric"></label>
+        </div>
+      </div>
+
+      <details class="card adv">
+        <summary>Avançado <small>(raramente precisa mexer)</small></summary>
+        <div class="fields">
+          <label class="field"><span>Nome da marca</span><input id="cfg-bname"></label>
+          <label class="field"><span>Slogan</span><input id="cfg-btag"></label>
+          <label class="field"><span>Domínio</span><input id="cfg-bdomain" placeholder="seusite.com.br"><small>O endereço completo (https://…) é montado sozinho.</small></label>
+          <label class="field"><span>Google Analytics (ID)</span><input id="cfg-ga" placeholder="G-XXXXXXXXXX"></label>
+        </div>
+      </details>
+    </section>
+  </main>
+
+  <!-- NOVO PROJETO: só pede o nome -->
+  <dialog id="dlg-new" class="small">
+    <form method="dialog" id="form-new">
+      <h2>Novo projeto</h2>
+      <p class="muted">Como ele se chama? Depois você adiciona as fotos e o resto.</p>
+      <input id="new-name" placeholder="Ex.: Barbearia Central" autocomplete="off" required maxlength="80">
+      <div class="row end">
+        <button type="button" class="btn ghost" data-close>Cancelar</button>
+        <button class="btn" id="new-create">Criar e continuar →</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- EDITAR PROJETO -->
+  <dialog id="dlg-project">
+    <div class="dlg-head">
+      <div><span class="kicker">PROJETO</span><h2 id="pj-title">—</h2></div>
+      <button class="x" data-close aria-label="Fechar">×</button>
+    </div>
+
+    <div class="dlg-body">
+      <div class="block">
+        <div class="block-head"><h3>1. Fotos</h3><p>A primeira foto é a capa. Arraste para trocar a ordem.</p></div>
+        <div class="gallery" id="gallery"></div>
+        <label class="drop" id="drop">
+          <input type="file" id="file-input" accept="image/*" multiple hidden>
+          <b>Arraste as fotos aqui</b>
+          <span>ou clique para escolher — elas são reduzidas e otimizadas sozinhas</span>
+          <em id="drop-status"></em>
+        </label>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><h3>2. Informações</h3></div>
+        <div class="fields">
+          <label class="field span2"><span>Nome do projeto</span><input id="pj-name" maxlength="80"></label>
+          <div class="field">
+            <span>Tipo</span>
+            <div class="chips-pick" id="pj-category-pick"></div>
+            <input id="pj-category" placeholder="Outro tipo…" maxlength="60">
+          </div>
+          <label class="field"><span>Segmento do cliente</span><input id="pj-segment" placeholder="Ex.: Barbearia, Restaurante…" maxlength="40"></label>
+          <label class="field"><span>Situação</span>
+            <select id="pj-status">
+              <option>Projeto real</option><option>Projeto conceitual</option>
+              <option>Projeto demonstrativo</option><option>Em desenvolvimento</option>
+            </select>
+          </label>
+          <label class="field"><span>Ano</span><input id="pj-year" inputmode="numeric" maxlength="4"></label>
+          <label class="field span2">
+            <span>Descrição curta</span>
+            <textarea id="pj-description" rows="3" maxlength="220" placeholder="Uma ou duas frases sobre o projeto."></textarea>
+            <small class="count" id="pj-desc-count"></small>
+          </label>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="pj-featured">
+          <i></i>
+          <span><b>Mostrar na página inicial</b><small id="featured-hint">Aparece entre os destaques da home.</small></span>
+        </label>
+      </div>
+
+      <details class="block more">
+        <summary><h3>3. Mais detalhes <small>(opcional — o site funciona sem isso)</small></h3></summary>
+        <div class="fields">
+          <label class="field span2"><span>Link do site publicado</span><input id="pj-url" type="url" placeholder="https://… (deixe vazio se não houver)"></label>
+          <label class="field span2"><span>Contexto <small>— quem era o cliente e o que ele precisava</small></span><textarea id="pj-context" rows="3"></textarea></label>
+          <label class="field span2"><span>Desafio <small>— o que estava difícil</small></span><textarea id="pj-challenge" rows="3"></textarea></label>
+          <label class="field span2"><span>Solução <small>— o que foi feito</small></span><textarea id="pj-solution" rows="3"></textarea></label>
+          <div class="field span2"><span>Entregas <small>— digite e aperte Enter</small></span><div class="tags" id="pj-delivery"></div></div>
+          <div class="field span2"><span>Tecnologias <small>— digite e aperte Enter</small></span><div class="tags" id="pj-tech"></div></div>
+        </div>
+      </details>
+    </div>
+
+    <div class="dlg-foot">
+      <div class="left">
+        <button class="btn ghost danger" id="pj-delete">Excluir</button>
+        <button class="btn ghost" id="pj-duplicate">Duplicar</button>
+      </div>
+      <div class="right">
+        <a class="btn ghost" id="pj-view" target="_blank" rel="noopener">Ver no site ↗</a>
+        <button class="btn" data-close>Pronto</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- PUBLICAR -->
+  <dialog id="dlg-publish" class="small">
+    <div class="dlg-head"><div><span class="kicker">NO AR</span><h2>Publicar o site</h2></div><button class="x" data-close aria-label="Fechar">×</button></div>
+    <div class="pub-body" id="pub-body"></div>
+  </dialog>
+
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+  <script src="../js/config.js"></script>
+  <script src="../js/projects-data.js"></script>
+  <script src="editor.js"></script>
+</body>
+</html>

@@ -77,7 +77,7 @@ Qualquer uma destas opções funciona sem configuração adicional:
 2. **GitHub Pages**: suba os arquivos para um repositório e ative o Pages nas configurações, apontando para a branch principal.
 3. **Qualquer hospedagem compartilhada**: envie os arquivos por FTP para a pasta pública (`public_html` ou equivalente).
 
-Depois do deploy, aponte o domínio **igorcabral.com.br** para o host escolhido (registro DNS tipo A ou CNAME, conforme a documentação do provedor) e ative HTTPS — a maioria dos hosts acima faz isso automaticamente.
+Depois do deploy, aponte o domínio **igorcabral.dev.br** para o host escolhido (registro DNS tipo A ou CNAME, conforme a documentação do provedor) e ative HTTPS — a maioria dos hosts acima faz isso automaticamente.
 
 ## Antes de publicar
 
@@ -90,7 +90,7 @@ Depois do deploy, aponte o domínio **igorcabral.com.br** para o host escolhido 
 
 O site inclui integração preparada para Google Analytics 4 em `js/config.js`. Substitua `G-XXXXXXXXXX` pelo ID de medição real da propriedade GA4. O carregamento da análise ocorre somente após o visitante aceitar a análise no aviso de privacidade.
 
-O Google Analytics é uma ferramenta de medição e **não é um fator direto de ranqueamento**. Para SEO, também configure o domínio no Google Search Console, envie `https://igorcabral.com.br/sitemap.xml`, mantenha páginas rápidas e conteúdo relevante e monitore Core Web Vitals.
+O Google Analytics é uma ferramenta de medição e **não é um fator direto de ranqueamento**. Para SEO, também configure o domínio no Google Search Console, envie `https://igorcabral.dev.br/sitemap.xml`, mantenha páginas rápidas e conteúdo relevante e monitore Core Web Vitals.
 
 ## 404
 

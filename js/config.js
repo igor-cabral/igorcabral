@@ -14,8 +14,8 @@ const SITE_CONFIG = {
     "defaultMessage": "Oi, Igor! Vi seu site e quero criar o site do meu negócio!"
   },
   "instagram": {
-    "handle": "@igorlcabral",
-    "url": "https://instagram.com/igorlcabral"
+    "handle": "@igorcabral.web",
+    "url": "https://instagram.com/igorcabral.web"
   },
   "email": "igorlcabral@icloud.com",
   "analytics": {
@@ -23,7 +23,7 @@ const SITE_CONFIG = {
   },
   "prices": {
     "siteMin": 250,
-    "siteMax": 2000,
+    "siteMax": 0,
     "domain": 40,
     "currency": "R$"
   }
