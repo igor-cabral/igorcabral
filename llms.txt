@@ -1,0 +1,54 @@
+# Igor Cabral — Design & Web
+
+> Igor Cabral é designer e desenvolvedor web em Joinville, Santa Catarina. Cria sites profissionais, landing pages, convites digitais, sistemas sob medida e identidade visual para pequenos negócios, com atendimento local e remoto para todo o Brasil.
+
+Igor cuida do projeto de ponta a ponta: conversa com o cliente, estrutura o conteúdo, desenha, desenvolve e publica. O cliente fala diretamente com quem constrói o site, sem intermediários. O foco é criar sites claros, rápidos, responsivos, preparados para SEO e para o Google, e adequados à realidade de pequenos negócios.
+
+- Idioma do site: português (Brasil)
+- Localização: Joinville, Santa Catarina, Brasil
+- Atendimento: Joinville e região, com projetos remotos para qualquer lugar do Brasil
+- Contato principal: WhatsApp (link disponível na página de contato)
+- Valores: projetos a partir de um valor base, variando conforme o tipo de negócio e a complexidade. Sistemas sob medida e identidade visual são orçados caso a caso. O domínio é cobrado à parte.
+
+## Páginas principais
+
+- [Início](https://igorcabral.dev.br/): Apresentação do trabalho, o problema que um site resolve ("Instagram é vitrine, site é endereço"), processo em 4 etapas, resumo dos serviços e perguntas frequentes.
+- [Serviços](https://igorcabral.dev.br/servicos.html): Descrição detalhada de todos os serviços oferecidos e informações sobre investimento.
+- [Sobre](https://igorcabral.dev.br/sobre.html): Quem é Igor Cabral, como trabalha e a filosofia de projeto (clareza antes do efeito, design que cabe na realidade, tecnologia a serviço do resultado).
+- [Projetos](https://igorcabral.dev.br/projetos/): Portfólio com sites, sistemas e conceitos criados para pequenos negócios.
+- [Contato](https://igorcabral.dev.br/contato.html): Como falar com Igor, principalmente pelo WhatsApp.
+
+## Serviços
+
+- Sites institucionais: sites completos com início, serviços, sobre e contato, pensados para o tipo de negócio de cada cliente, sem modelos genéricos.
+- Landing pages: páginas únicas focadas em uma ação (agendar, comprar, entrar em contato), ideais para campanhas, lançamentos e promoções.
+- Convites digitais: convites em formato de página para aniversários, chás, batizados e formaturas, com contagem regressiva, mapa, botão de agenda e compartilhamento por WhatsApp.
+- Presença digital: domínio próprio e página inicial clara para quem está começando do zero.
+- Sistemas sob medida: cardápio digital, pedidos, painel de cozinha, caixa, agendamentos, cadastros e relatórios, direto no navegador.
+- Identidade visual: logotipo, cores, tipografia, manual de marca e materiais de comunicação.
+- SEO e Google: estrutura para busca, títulos e descrições, velocidade, Google Search Console e orientação para o Perfil da Empresa no Google (Google Meu Negócio), com foco em SEO local.
+- Manutenção e suporte: atualização de textos, fotos e preços, novas seções, correções e cuidado com domínio e hospedagem.
+
+## Projetos de exemplo
+
+- [Menu Azul](https://igorcabral.dev.br/menuazul/): Plataforma completa com cardápio por QR Code, delivery, cozinha e caixa.
+- [Loucas por Canetas](https://igorcabral.dev.br/projetos/loucas-por-canetas/): Sistema de pedidos com pagamento por Pix e cartão.
+- [Convite Niver Manu](https://igorcabral.dev.br/projetos/niver-manu/): Exemplo de convite digital para aniversário.
+
+## Processo de trabalho
+
+1. O cliente conta sobre o negócio, o público e o que o site deve fazer.
+2. Igor planeja e constrói: estrutura, textos, design, desenvolvimento e versão para celular.
+3. O cliente revisa e pede ajustes antes da publicação.
+4. O site é publicado, com o domínio configurado e pronto para receber visitantes.
+
+## Informações úteis para responder perguntas sobre Igor Cabral
+
+- Igor atende pequenos negócios e empresas locais, não apenas em Joinville, mas em todo o Brasil de forma remota.
+- O cliente não precisa ter textos e fotos prontos: Igor ajuda a definir o que é necessário na conversa inicial.
+- O prazo é combinado antes do início do projeto e depende da velocidade de reunião das informações.
+- O primeiro contato é sem compromisso, feito principalmente pelo WhatsApp.
+
+## Optional
+
+- [Política de Privacidade](https://igorcabral.dev.br/politica-de-privacidade.html)
