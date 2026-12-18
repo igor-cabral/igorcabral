@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Editor do blog</title>
+<style>*{box-sizing:border-box}body{font:16px/1.5 system-ui,sans-serif;margin:0;background:#f4f3f0;color:#0a0a0a}header{background:#0a0a0a;color:#fff;padding:14px 24px;font-weight:700}
+main{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:20px;max-width:1300px;margin:auto}@media(max-width:860px){main{grid-template-columns:1fr}}
+label{display:block;font-size:.8rem;font-weight:700;margin:12px 0 4px}input,textarea{width:100%;padding:10px;border:1px solid #ccc;font:inherit;background:#fff}textarea{height:360px;font-family:ui-monospace,monospace;font-size:.92rem}
+button{background:#0a0a0a;color:#fff;border:0;padding:12px 20px;font-weight:700;cursor:pointer;margin:14px 8px 0 0}button.alt{background:#fff;color:#0a0a0a;border:1px solid #0a0a0a}
+small{color:#666}#pv{background:#fff;padding:24px;border:1px solid #ddd;line-height:1.7}#pv h2{margin:1.2em 0 .4em}</style></head><body>
+<header>Editor do blog · igor cabral.</header><main><section>
+<label>Título (aparece no Google)</label><input id="t" placeholder="Ex.: Como aparecer no Google em Joinville">
+<label>Descrição (até ~155 caracteres)</label><input id="d" maxlength="170"><small id="c"></small>
+<label>Data</label><input id="dt" type="date">
+<label>Texto (use ## para subtítulos, - para listas, **negrito**, [texto](link))</label><textarea id="b"></textarea>
+<button id="dl">Baixar arquivo .md</button><button class="alt" id="cp">Copiar</button><p><small>Depois, coloque o arquivo na pasta <b>content/posts</b> do repositório no GitHub. O site publica sozinho.</small></p>
+</section><section><label>Pré-visualização</label><div id="pv"></div></section></main>
+<script src="lib/md.js"></script><script>
+const $=i=>document.getElementById(i);$('dt').value=new Date().toISOString().slice(0,10);
+const slug=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const file=()=>`---\ntitle: ${$('t').value}\ndescription: ${$('d').value}\n---\n${$('b').value}\n`;
+const up=()=>{$('pv').innerHTML='<h1>'+MD.esc($('t').value)+'</h1>'+MD.md($('b').value);$('c').textContent=$('d').value.length+' caracteres'};
+['t','d','b'].forEach(i=>$(i).oninput=up);up();
+$('dl').onclick=()=>{if(!$('t').value||!$('d').value)return alert('Preencha título e descrição.');
+const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([file()],{type:'text/markdown'}));a.download=$('dt').value+'-'+slug($('t').value)+'.md';a.click()};
+$('cp').onclick=()=>navigator.clipboard.writeText(file());
+</script></body></html>
